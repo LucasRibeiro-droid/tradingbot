@@ -230,3 +230,4 @@
 | 2026-11-27 19:42 | session start (practice): NAV 100007.0365 GBP, 0 trade(s) open in the state |  |  |
 | 2026-11-27 22:00 | market closed and nothing open: session end |  |  |
 | 2026-11-30 02:56 | session start (practice): NAV 100007.0365 GBP, 0 trade(s) open in the state |  |  |
+| 2026-11-30 04:00 | error in the cycle: GET /v3/accounts/101-004-40823841-001/pricing?instruments=XAU_USD%2CNAS100_USD%2CGBP_USD: HTTP 401: {"errorMessage":"Insufficient authorization to perform request."} | this minute skipped | retry next minute |
