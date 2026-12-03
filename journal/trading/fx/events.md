@@ -249,3 +249,4 @@
 | 2026-12-02 17:02 | session start (practice): NAV 100007.0365 GBP, 0 trade(s) open in the state |  |  |
 | 2026-12-02 22:00 | market closed and nothing open: session end |  |  |
 | 2026-12-03 18:47 | session start (practice): NAV 100007.0365 GBP, 0 trade(s) open in the state |  |  |
+| 2026-12-03 22:00 | market closed and nothing open: session end |  |  |
