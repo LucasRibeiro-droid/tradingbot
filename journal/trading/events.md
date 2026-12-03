@@ -117,3 +117,5 @@
 | 2026-12-03 14:26 | session start (paper): equity 97027.95, buying power 388111.8, shorting on |  |  |
 | 2026-12-03 20:12 | session hand-off (runner time limit) | positions stay protected at Alpaca | next run resumes from the saved state |
 | 2026-12-03 20:13 | session start (paper): equity 97123.6, buying power 354375.88, shorting on |  |  |
+| 2026-12-03 20:55 | flattened before the close | verified flat after 2 round(s) |  |
+| 2026-12-03 20:55 | session end | 0 trades, 0 instruments | review to write |
