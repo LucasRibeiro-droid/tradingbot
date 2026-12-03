@@ -10,3 +10,6 @@
 {"type": "exit", "t": "2026-10-30T19:55:26+00:00", "symbol": "MPWR", "entry": 1255.98, "exit": 1173.01, "how": "stop", "pnl": -580.79, "r": -1.008, "return_bps": -660.6}
 {"type": "exit", "t": "2026-10-30T19:55:26+00:00", "symbol": "REGN", "entry": 920.41, "exit": 925.28, "how": "close", "pnl": 48.7, "r": 0.067, "return_bps": 52.9}
 {"type": "exit", "t": "2026-10-30T19:55:26+00:00", "symbol": "DELL", "entry": 439.167273, "exit": 413.5, "how": "stop", "pnl": -564.68, "r": -1.009, "return_bps": -584.5}
+{"type": "entry_submitted", "t": "2026-12-03T15:00:16+00:00", "symbol": "PANW", "gain_at_10": 0.0416, "signal_price": 464.88, "stop": 445.94, "qty": 20, "risk_pct_of_equity": 0.39, "cid": "day_rs3-2026-12-03-PANW", "order_id": "9c6190fb-e8ca-4efc-bdb4-c84e792268a5"}
+{"type": "entry_submitted", "t": "2026-12-03T15:00:16+00:00", "symbol": "CRWD", "gain_at_10": 0.0376, "signal_price": 270.55, "stop": 260.11, "qty": 35, "risk_pct_of_equity": 0.377, "cid": "day_rs3-2026-12-03-CRWD", "order_id": "4b32b5bc-0f9a-4a2b-8669-be937b9d86f0"}
+{"type": "entry_submitted", "t": "2026-12-03T15:00:16+00:00", "symbol": "MRVL", "gain_at_10": 0.0348, "signal_price": 161.835, "stop": 155.71, "qty": 59, "risk_pct_of_equity": 0.372, "cid": "day_rs3-2026-12-03-MRVL", "order_id": "318e0b44-86bb-48a9-b967-f5f6e902c436"}
