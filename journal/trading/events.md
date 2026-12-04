@@ -120,3 +120,4 @@
 | 2026-12-03 20:55 | flattened before the close | verified flat after 2 round(s) |  |
 | 2026-12-03 20:55 | session end | 0 trades, 0 instruments | review to write |
 | 2026-12-04 20:17 | session start (paper): equity 96947.72, buying power 387790.88, shorting on |  |  |
+| 2026-12-04 20:55 | session end | 0 trades, 0 instruments | review to write |
