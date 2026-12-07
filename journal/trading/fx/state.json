@@ -47,14 +47,14 @@
      "order_id": "184",
      "units": 1.7,
      "target": 3763.63,
-     "trade_id": null
+     "trade_id": "198"
     },
     {
      "client_id": "crt_fx-XAU_USD-202612071420-1",
      "order_id": "185",
      "units": 1.7,
      "target": 3775.73,
-     "trade_id": null
+     "trade_id": "201"
     }
    ],
    "closed": false,
@@ -77,17 +77,17 @@
      "order_id": "186",
      "units": 1.7,
      "target": 3763.45,
-     "trade_id": null
+     "trade_id": "188"
     },
     {
      "client_id": "crt_fx-XAU_USD-202612071425-1",
      "order_id": "187",
      "units": 1.7,
      "target": 3769.32,
-     "trade_id": null
+     "trade_id": "191"
     }
    ],
-   "closed": false,
+   "closed": true,
    "page": "journal/trading/fx/trades/2026-12-07_1425_XAU_USD.md"
   }
  ],
