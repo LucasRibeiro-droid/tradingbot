@@ -117,7 +117,7 @@
      "trade_id": null
     }
    ],
-   "closed": false,
+   "closed": true,
    "page": "journal/trading/fx/trades/2026-12-07_1445_XAU_USD.md"
   },
   {
@@ -147,7 +147,7 @@
      "trade_id": null
     }
    ],
-   "closed": false,
+   "closed": true,
    "page": "journal/trading/fx/trades/2026-12-07_1450_XAU_USD.md"
   }
  ],
@@ -175,6 +175,10 @@
   [
    "levels",
    "2026-12-07-575"
+  ],
+  [
+   "levels",
+   "2026-12-07-600"
   ]
  ]
 }
