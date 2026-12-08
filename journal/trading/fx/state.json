@@ -197,14 +197,14 @@
      "order_id": "218",
      "units": 0.24,
      "target": 26654.0,
-     "trade_id": null
+     "trade_id": "220"
     },
     {
      "client_id": "crt_fx-NAS100_USD-202612081935-1",
      "order_id": "219",
      "units": 0.24,
      "target": 26625.6,
-     "trade_id": null
+     "trade_id": "223"
     }
    ],
    "closed": false,
