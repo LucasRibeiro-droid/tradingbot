@@ -83,3 +83,4 @@
 {"type": "entry_filled", "t": "2026-12-08T19:50:20+00:00", "instrument": "NAS100_USD", "setup_t": "2026-12-08T19:30:00Z", "part": "crt_fx-NAS100_USD-202612081930-0"}
 {"type": "entry_filled", "t": "2026-12-08T19:50:20+00:00", "instrument": "NAS100_USD", "setup_t": "2026-12-08T19:30:00Z", "part": "crt_fx-NAS100_USD-202612081930-1"}
 {"type": "exit", "t": "2026-12-08T19:50:20+00:00", "instrument": "NAS100_USD", "setup_t": "2026-12-08T19:35:00Z", "entry": 26668.6, "stop": 26682.4, "targets": [26654.0, 26625.6], "exits": [[26683.4, 0.24, "stop"], [26683.4, 0.24, "stop"]], "units": 0.48, "r": -1.072, "realized_pl_account_ccy": -5.51}
+{"type": "exit", "t": "2026-12-08T19:55:24+00:00", "instrument": "NAS100_USD", "setup_t": "2026-12-08T19:30:00Z", "entry": 26682.4, "stop": 26694.0, "targets": [26670.8, 26647.6], "exits": [[26670.6, 0.24, "target"], [26694.1, 0.24, "stop"]], "units": 0.48, "r": 0.004, "realized_pl_account_ccy": -0.02}
