@@ -2,36 +2,6 @@
  "trades": [
   {
    "instrument": "XAU_USD",
-   "setup_t": "2026-12-07T14:20:00Z",
-   "direction": 1,
-   "entry": 3757.58,
-   "stop": 3751.53,
-   "targets": [
-    3763.63,
-    3775.73
-   ],
-   "expires_at": "2026-12-07T15:00:00+00:00",
-   "parts": [
-    {
-     "client_id": "crt_fx-XAU_USD-202612071420-0",
-     "order_id": "184",
-     "units": 1.7,
-     "target": 3763.63,
-     "trade_id": "198"
-    },
-    {
-     "client_id": "crt_fx-XAU_USD-202612071420-1",
-     "order_id": "185",
-     "units": 1.7,
-     "target": 3775.73,
-     "trade_id": "201"
-    }
-   ],
-   "closed": true,
-   "page": "journal/trading/fx/trades/2026-12-07_1420_XAU_USD.md"
-  },
-  {
-   "instrument": "XAU_USD",
    "setup_t": "2026-12-07T14:25:00Z",
    "direction": 1,
    "entry": 3760.515,
@@ -193,10 +163,6 @@
   [
    "NAS100_USD",
    "2026-12-08T21:15:00Z"
-  ],
-  [
-   "XAU_USD",
-   "2026-12-07T14:20:00Z"
   ],
   [
    "XAU_USD",
