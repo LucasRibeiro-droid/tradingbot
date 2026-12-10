@@ -6,3 +6,4 @@ Model: tradingbot/live/hl_predict.py (fit on QQQ 2016-2026; when it says 80%+ it
 | Time (ET) | Price | High so far | Low so far | Chance the high is in | Chance the low is in |
 |---|---|---|---|---|---|
 | 10:00 | 26908.6 | 27008.2 | 26560.2 | 16% | 69% |
+| 10:30 | 26485.9 | 27008.2 | 26421.8 | 94% | 12% |
