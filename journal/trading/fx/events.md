@@ -293,3 +293,6 @@
 | 2026-12-10 22:00 | market closed and nothing open: session end |  |  |
 | 2026-12-11 08:13 | session start (practice): NAV 100012.7900 GBP, 0 trade(s) open in the state |  |  |
 | 2026-12-11 13:58 | session hand-off (runner time limit) | orders and trades stay protected at OANDA | next run resumes |
+| 2026-12-11 13:59 | session start (practice): NAV 100012.7900 GBP, 0 trade(s) open in the state |  |  |
+| 2026-12-11 14:00 | error in the cycle: GET /v3/instruments/NAS100_USD/candles?granularity=M5&price=M&from=2026-10-27T14%3A00%3A40.000000000Z&count=5000: HTTP 504: error code: 504
+ | this minute skipped | retry next minute |
