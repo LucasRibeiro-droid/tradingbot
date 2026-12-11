@@ -87,7 +87,7 @@
      "trade_id": "245"
     }
    ],
-   "closed": false,
+   "closed": true,
    "page": "journal/trading/fx/trades/2026-12-11_1450_NAS100_USD.md"
   }
  ],
@@ -223,6 +223,10 @@
   [
    "levels",
    "2026-12-11-575"
+  ],
+  [
+   "levels",
+   "2026-12-11-600"
   ]
  ]
 }
