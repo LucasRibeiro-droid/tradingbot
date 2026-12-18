@@ -27,7 +27,7 @@
      "trade_id": "269"
     }
    ],
-   "closed": false,
+   "closed": true,
    "page": "journal/trading/fx/trades/2026-12-18_1920_XAU_USD.md"
   },
   {
@@ -181,6 +181,10 @@
   [
    "levels",
    "2026-12-18-870"
+  ],
+  [
+   "levels",
+   "2026-12-18-930"
   ]
  ]
 }
