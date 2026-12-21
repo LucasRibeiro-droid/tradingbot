@@ -87,7 +87,7 @@
      "trade_id": null
     }
    ],
-   "closed": false,
+   "closed": true,
    "page": "journal/trading/fx/trades/2026-12-21_0430_XAU_USD.md"
   },
   {
@@ -117,7 +117,7 @@
      "trade_id": null
     }
    ],
-   "closed": false,
+   "closed": true,
    "page": "journal/trading/fx/trades/2026-12-21_0435_XAU_USD.md"
   },
   {
@@ -147,7 +147,7 @@
      "trade_id": null
     }
    ],
-   "closed": false,
+   "closed": true,
    "page": "journal/trading/fx/trades/2026-12-21_0440_XAU_USD.md"
   },
   {
