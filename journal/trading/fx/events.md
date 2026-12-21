@@ -337,3 +337,4 @@
 | 2026-12-21 01:25 | session start (practice): NAV 99963.9898 GBP, 0 trade(s) open in the state |  |  |
 | 2026-12-21 02:10 | error in the cycle: GET /v3/accounts/101-004-40823841-001/pricing?instruments=XAU_USD%2CNAS100_USD%2CGBP_USD: HTTP 520: error code: 520
  | this minute skipped | retry next minute |
+| 2026-12-21 07:10 | session hand-off (runner time limit) | orders and trades stay protected at OANDA | next run resumes |
