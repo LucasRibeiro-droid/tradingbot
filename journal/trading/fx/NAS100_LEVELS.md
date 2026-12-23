@@ -17,3 +17,5 @@ Model: tradingbot/live/hl_predict.py (fit on QQQ 2016-2026; when it says 80%+ it
 | 14:30 | 27782.0 | 27798.0 | 27443.0 | 25% | 99% |
 | 15:00 | 27799.0 | 27804.0 | 27443.0 | 23% | 100% |
 | 15:30 | 27814.6 | 27834.6 | 27443.0 | 32% | 100% |
+
+**Result:** high 27907.0 (inside the band), low 27443.0 (inside the band).
