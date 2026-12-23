@@ -367,3 +367,4 @@
  | this minute skipped | retry next minute |
 | 2026-12-23 21:00 | error in the cycle: GET /v3/instruments/XAU_USD/candles?granularity=M5&price=M&from=2026-12-23T20%3A55%3A00.000000000Z&count=5000: HTTP 520: error code: 520
  | this minute skipped | retry next minute |
+| 2026-12-23 22:00 | market closed and nothing open: session end |  |  |
