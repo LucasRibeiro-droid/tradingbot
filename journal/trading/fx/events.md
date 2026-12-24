@@ -369,3 +369,5 @@
  | this minute skipped | retry next minute |
 | 2026-12-23 22:00 | market closed and nothing open: session end |  |  |
 | 2026-12-24 02:34 | session start (practice): NAV 99954.4600 GBP, 0 trade(s) open in the state |  |  |
+| 2026-12-24 03:00 | error in the cycle: GET /v3/instruments/XAU_USD/candles?granularity=M5&price=M&from=2026-12-24T02%3A55%3A00.000000000Z&count=5000: HTTP 520: error code: 520
+ | this minute skipped | retry next minute |
