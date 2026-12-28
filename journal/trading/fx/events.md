@@ -389,3 +389,4 @@
 | 2026-12-25 20:00 | error in the cycle: GET /v3/instruments/NAS100_USD/candles?granularity=M5&price=M&from=2026-12-24T18%3A10%3A00.000000000Z&count=5000: HTTP 520: error code: 520
  | this minute skipped | retry next minute |
 | 2026-12-25 22:00 | market closed and nothing open: session end |  |  |
+| 2026-12-28 01:26 | session start (practice): NAV 99954.4600 GBP, 0 trade(s) open in the state |  |  |
