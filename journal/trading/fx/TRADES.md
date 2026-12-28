@@ -21,3 +21,4 @@
 | 2026-12-18 19:25 | XAU_USD | short | -1.03 | -4.70 | [page](trades/2026-12-18_1925_XAU_USD.md) |
 | 2026-12-18 19:20 | XAU_USD | short | -1.01 | -8.46 | [page](trades/2026-12-18_1920_XAU_USD.md) |
 | 2026-12-21 04:45 | XAU_USD | long | -1.01 | -9.53 | [page](trades/2026-12-21_0445_XAU_USD.md) |
+| 2026-12-28 02:35 | XAU_USD | short | +2.06 | +21.84 | [page](trades/2026-12-28_0235_XAU_USD.md) |
