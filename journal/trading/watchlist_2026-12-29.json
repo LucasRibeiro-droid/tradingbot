@@ -1,0 +1,442 @@
+{
+ "t": "2026-12-29T19:36:41+00:00",
+ "watch": [
+  {
+   "symbol": "SPY",
+   "price": 738.58,
+   "dollar_volume_m": 35923.7,
+   "range_pct": 1.31,
+   "daily_bias": "none",
+   "name": "State Street SPDR S&P 500 ETF Trust",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "NVDA",
+   "price": 141.85,
+   "dollar_volume_m": 34150.5,
+   "range_pct": 4.07,
+   "daily_bias": "none",
+   "name": "NVIDIA Corporation Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "QQQ",
+   "price": 678.67,
+   "dollar_volume_m": 27673.5,
+   "range_pct": 1.81,
+   "daily_bias": "up",
+   "name": "Invesco QQQ Trust, Series 1",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "MU",
+   "price": 746.26,
+   "dollar_volume_m": 27645.5,
+   "range_pct": 5.64,
+   "daily_bias": "down",
+   "name": "Micron Technology, Inc. Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "SPCX",
+   "price": 154.47,
+   "dollar_volume_m": 15967.6,
+   "range_pct": 4.27,
+   "daily_bias": "up",
+   "name": "Space Exploration Technologies Corp. Class A Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "AAPL",
+   "price": 343.76,
+   "dollar_volume_m": 13859.5,
+   "range_pct": 1.76,
+   "daily_bias": "up",
+   "name": "Apple Inc. Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "TSLA",
+   "price": 385.83,
+   "dollar_volume_m": 12124.8,
+   "range_pct": 3.45,
+   "daily_bias": "up",
+   "name": "Tesla, Inc. Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "AVGO",
+   "price": 404.12,
+   "dollar_volume_m": 11562.7,
+   "range_pct": 3.9,
+   "daily_bias": "up",
+   "name": "Broadcom Inc. Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "MSFT",
+   "price": 463.73,
+   "dollar_volume_m": 11462.7,
+   "range_pct": 2.39,
+   "daily_bias": "up",
+   "name": "Microsoft Corporation Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "AMD",
+   "price": 484.13,
+   "dollar_volume_m": 10740.8,
+   "range_pct": 5.22,
+   "daily_bias": "up",
+   "name": "Advanced Micro Devices, Inc. Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "AMZN",
+   "price": 274.04,
+   "dollar_volume_m": 9926.1,
+   "range_pct": 2.27,
+   "daily_bias": "up",
+   "name": "Amazon.com, Inc. Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "SNDK",
+   "price": 87.7,
+   "dollar_volume_m": 9412.5,
+   "range_pct": 7.37,
+   "daily_bias": "none",
+   "name": "Sandisk Corporation Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "META",
+   "price": 729.11,
+   "dollar_volume_m": 8927.4,
+   "range_pct": 2.94,
+   "daily_bias": "up",
+   "name": "Meta Platforms, Inc. Class A Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "GOOGL",
+   "price": 290.16,
+   "dollar_volume_m": 8785.0,
+   "range_pct": 2.65,
+   "daily_bias": "none",
+   "name": "Alphabet Inc. Class A Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "VOO",
+   "price": 679.22,
+   "dollar_volume_m": 7844.7,
+   "range_pct": 1.31,
+   "daily_bias": "none",
+   "name": "Vanguard S&P 500 ETF",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "GOOG",
+   "price": 285.76,
+   "dollar_volume_m": 5769.9,
+   "range_pct": 2.6,
+   "daily_bias": "none",
+   "name": "Alphabet Inc. Class C Capital Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "INTC",
+   "price": 58.44,
+   "dollar_volume_m": 4997.8,
+   "range_pct": 4.84,
+   "daily_bias": "none",
+   "name": "Intel Corporation Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "SOXX",
+   "price": 142.61,
+   "dollar_volume_m": 4826.1,
+   "range_pct": 3.81,
+   "daily_bias": "none",
+   "name": "iShares Semiconductor ETF",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "TSM",
+   "price": 348.03,
+   "dollar_volume_m": 4174.2,
+   "range_pct": 2.84,
+   "daily_bias": "none",
+   "name": "Taiwan Semiconductor Manufacturing Company Ltd.",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "ORCL",
+   "price": 117.71,
+   "dollar_volume_m": 3842.4,
+   "range_pct": 4.32,
+   "daily_bias": "none",
+   "name": "Oracle Corp",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "PLTR",
+   "price": 206.82,
+   "dollar_volume_m": 3405.8,
+   "range_pct": 3.77,
+   "daily_bias": "up",
+   "name": "Palantir Technologies Inc. Class A Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "GLD",
+   "price": 329.02,
+   "dollar_volume_m": 2770.0,
+   "range_pct": 1.37,
+   "daily_bias": "none",
+   "name": "SPDR Gold Trust, SPDR Gold Shares",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "CRWV",
+   "price": 57.79,
+   "dollar_volume_m": 2406.0,
+   "range_pct": 8.09,
+   "daily_bias": "up",
+   "name": "CoreWeave, Inc. Class A Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "MSTR",
+   "price": 63.6,
+   "dollar_volume_m": 2384.3,
+   "range_pct": 6.21,
+   "daily_bias": "up",
+   "name": "Strategy Inc Common Stock Class A",
+   "change_pct": null,
+   "why": "liquid"
+  },
+  {
+   "symbol": "NFLX",
+   "price": 64.6,
+   "dollar_volume_m": 2375.6,
+   "range_pct": 2.99,
+   "daily_bias": "up",
+   "name": "Netflix, Inc. Common Stock",
+   "change_pct": null,
+   "why": "liquid"
+  }
+ ],
+ "also_qualified": [
+  {
+   "symbol": "IBIT",
+   "price": 27.52,
+   "dollar_volume_m": 2262.0,
+   "range_pct": 3.61,
+   "daily_bias": "up",
+   "name": "iShares Bitcoin Trust ETF Shares",
+   "change_pct": null
+  },
+  {
+   "symbol": "MRNA",
+   "price": 234.82,
+   "dollar_volume_m": 2251.6,
+   "range_pct": 7.04,
+   "daily_bias": "none",
+   "name": "Moderna, Inc. Common Stock",
+   "change_pct": null
+  },
+  {
+   "symbol": "SKHY",
+   "price": 121.48,
+   "dollar_volume_m": 2038.9,
+   "range_pct": 4.42,
+   "daily_bias": "none",
+   "name": "SK hynix Inc. American Depositary Shares",
+   "change_pct": null
+  },
+  {
+   "symbol": "UBER",
+   "price": 60.86,
+   "dollar_volume_m": 1336.8,
+   "range_pct": 2.58,
+   "daily_bias": "down",
+   "name": "Uber Technologies, Inc.",
+   "change_pct": null
+  },
+  {
+   "symbol": "HOOD",
+   "price": 73.83,
+   "dollar_volume_m": 1297.4,
+   "range_pct": 4.65,
+   "daily_bias": "up",
+   "name": "Robinhood Markets, Inc. Class A Common Stock",
+   "change_pct": null
+  },
+  {
+   "symbol": "IONQ",
+   "price": 29.57,
+   "dollar_volume_m": 1046.7,
+   "range_pct": 8.58,
+   "daily_bias": "none",
+   "name": "IonQ, Inc.",
+   "change_pct": null
+  },
+  {
+   "symbol": "IREN",
+   "price": 13.97,
+   "dollar_volume_m": 984.3,
+   "range_pct": 9.48,
+   "daily_bias": "none",
+   "name": "IREN Limited Ordinary Shares",
+   "change_pct": null
+  },
+  {
+   "symbol": "SCHD",
+   "price": 34.93,
+   "dollar_volume_m": 971.2,
+   "range_pct": 1.12,
+   "daily_bias": "none",
+   "name": "Schwab US Dividend Equity ETF",
+   "change_pct": null
+  },
+  {
+   "symbol": "RKLB",
+   "price": 54.2,
+   "dollar_volume_m": 918.2,
+   "range_pct": 6.34,
+   "daily_bias": "none",
+   "name": "Rocket Lab Corporation Common Stock",
+   "change_pct": null
+  },
+  {
+   "symbol": "SOFI",
+   "price": 13.15,
+   "dollar_volume_m": 687.5,
+   "range_pct": 3.72,
+   "daily_bias": "none",
+   "name": "SoFi Technologies, Inc. Common Stock",
+   "change_pct": null
+  },
+  {
+   "symbol": "MP",
+   "price": 42.09,
+   "dollar_volume_m": 512.6,
+   "range_pct": 7.75,
+   "daily_bias": "up",
+   "name": "MP Materials Corp.",
+   "change_pct": null
+  },
+  {
+   "symbol": "WULF",
+   "price": 10.82,
+   "dollar_volume_m": 483.0,
+   "range_pct": 8.91,
+   "daily_bias": "none",
+   "name": "TeraWulf Inc. Common Stock",
+   "change_pct": null
+  },
+  {
+   "symbol": "CIFR",
+   "price": 7.28,
+   "dollar_volume_m": 326.9,
+   "range_pct": 11.02,
+   "daily_bias": "up",
+   "name": "Cipher Digital Inc. Common Stock",
+   "change_pct": null
+  },
+  {
+   "symbol": "USAR",
+   "price": 6.89,
+   "dollar_volume_m": 284.5,
+   "range_pct": 11.17,
+   "daily_bias": "none",
+   "name": "USA Rare Earth, Inc. Class A Common Stock",
+   "change_pct": null
+  },
+  {
+   "symbol": "RGTI",
+   "price": 10.23,
+   "dollar_volume_m": 262.4,
+   "range_pct": 9.08,
+   "daily_bias": "none",
+   "name": "Rigetti Computing, Inc. Common Stock",
+   "change_pct": null
+  }
+ ],
+ "rejected": {
+  "RMSG": "price 0.09 < 5.0; dollar volume 7M < 50M",
+  "FOFO": "price 0.10 < 5.0; dollar volume 6M < 50M",
+  "SEED": "price 0.41 < 5.0; dollar volume 9M < 50M",
+  "TE": "price 0.55 < 5.0",
+  "HCAI": "price 0.02 < 5.0; dollar volume 7M < 50M",
+  "UWMC": "price 1.02 < 5.0; dollar volume 20M < 50M",
+  "GPRO": "price 0.90 < 5.0; dollar volume 31M < 50M",
+  "SOXL": "leveraged/inverse product: Direxion Daily Semiconductor Bull 3X ETF",
+  "XRX": "price 1.77 < 5.0; dollar volume 32M < 50M",
+  "CRML": "price 3.51 < 5.0",
+  "ANT": "not enough daily history",
+  "AXG": "price 0.11 < 5.0; dollar volume 1M < 50M",
+  "TAOP": "price 0.20 < 5.0; dollar volume 3M < 50M",
+  "PLUG": "price 1.08 < 5.0",
+  "NIO": "price 2.54 < 5.0",
+  "HUHU": "price 0.13 < 5.0; dollar volume 1M < 50M",
+  "ONDS": "price 4.94 < 5.0",
+  "STLA": "price 3.10 < 5.0",
+  "SOXS": "leveraged/inverse product: Direxion Daily Semiconductor Bear 3X ETF",
+  "ANTD": "leveraged/inverse product: Direxion Shares ETF Trust Direxion Daily Anthropic Bear 2X ETF",
+  "YDDL": "price 0.80 < 5.0; dollar volume 3M < 50M",
+  "OMSW": "price 0.03 < 5.0",
+  "OPEN": "price 1.15 < 5.0; dollar volume 47M < 50M",
+  "LAES": "price 2.19 < 5.0",
+  "TQQQ": "leveraged/inverse product: ProShares UltraPro QQQ",
+  "SNTI": "price 1.18 < 5.0; dollar volume 3M < 50M",
+  "GRAB": "price 2.71 < 5.0",
+  "BBD": "price 2.51 < 5.0",
+  "NVD": "leveraged/inverse product: GraniteShares ETF Trust GraniteShares 2x Short NVDA Daily ETF",
+  "KORU": "leveraged/inverse product: Direxion Daily MSCI South Korea Bull 3X ETF",
+  "BBAI": "price 1.65 < 5.0; dollar volume 39M < 50M",
+  "NCPL": "price 0.44 < 5.0; dollar volume 4M < 50M",
+  "SPDN": "leveraged/inverse product: Direxion Daily S&P 500 Bear 1X ETF",
+  "RETO": "price 0.13 < 5.0; dollar volume 34M < 50M",
+  "VTEB": "average daily range 0.42% < 1.0%",
+  "SMR": "price 3.05 < 5.0",
+  "EOSE": "price 1.81 < 5.0; dollar volume 33M < 50M",
+  "SGLY": "dollar volume 12M < 50M",
+  "YAAS": "price 4.02 < 5.0; dollar volume 12M < 50M",
+  "NFE": "dollar volume 2M < 50M",
+  "JEM": "price 4.95 < 5.0",
+  "SFWL": "price 4.70 < 5.0; dollar volume 0M < 50M",
+  "MAAS": "dollar volume 3M < 50M",
+  "BIII.U": "dollar volume 0M < 50M",
+  "CERY": "dollar volume 8M < 50M; average daily range 0.91% < 1.0%",
+  "TWN": "dollar volume 2M < 50M",
+  "TDTH": "dollar volume 0M < 50M",
+  "RSSX": "dollar volume 3M < 50M"
+ }
+}
