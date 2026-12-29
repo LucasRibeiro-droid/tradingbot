@@ -117,7 +117,7 @@
      "trade_id": "333"
     }
    ],
-   "closed": false,
+   "closed": true,
    "page": "journal/trading/fx/trades/2026-12-29_1450_NAS100_USD.md"
   }
  ],
