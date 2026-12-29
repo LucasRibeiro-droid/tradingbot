@@ -89,12 +89,46 @@
    ],
    "closed": true,
    "page": "journal/trading/fx/trades/2026-12-29_1425_NAS100_USD.md"
+  },
+  {
+   "instrument": "NAS100_USD",
+   "setup_t": "2026-12-29T14:50:00Z",
+   "direction": -1,
+   "entry": 27915.6,
+   "stop": 27944.6,
+   "targets": [
+    27886.6,
+    27828.6
+   ],
+   "expires_at": "2026-12-29T15:00:00+00:00",
+   "parts": [
+    {
+     "client_id": "crt_fx-NAS100_USD-202612291450-0",
+     "order_id": "328",
+     "units": 0.22,
+     "target": 27886.6,
+     "trade_id": null
+    },
+    {
+     "client_id": "crt_fx-NAS100_USD-202612291450-1",
+     "order_id": "329",
+     "units": 0.22,
+     "target": 27828.6,
+     "trade_id": null
+    }
+   ],
+   "closed": false,
+   "page": "journal/trading/fx/trades/2026-12-29_1450_NAS100_USD.md"
   }
  ],
  "seen": [
   [
    "NAS100_USD",
    "2026-12-29T14:25:00Z"
+  ],
+  [
+   "NAS100_USD",
+   "2026-12-29T14:50:00Z"
   ],
   [
    "XAU_USD",
