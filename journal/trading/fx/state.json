@@ -137,14 +137,14 @@
      "order_id": "340",
      "units": 1.7,
      "target": 3565.18,
-     "trade_id": null
+     "trade_id": "346"
     },
     {
      "client_id": "crt_fx-XAU_USD-202612300510-1",
      "order_id": "341",
      "units": 1.7,
      "target": 3572.53,
-     "trade_id": null
+     "trade_id": "349"
     }
    ],
    "closed": false,
@@ -197,14 +197,14 @@
      "order_id": "344",
      "units": 0.22,
      "target": 27915.9,
-     "trade_id": null
+     "trade_id": "352"
     },
     {
      "client_id": "crt_fx-NAS100_USD-202612300515-1",
      "order_id": "345",
      "units": 0.22,
      "target": 27960.1,
-     "trade_id": null
+     "trade_id": "355"
     }
    ],
    "closed": false,
