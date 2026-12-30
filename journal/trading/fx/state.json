@@ -227,14 +227,14 @@
      "order_id": "362",
      "units": 1.7,
      "target": 3569.165,
-     "trade_id": null
+     "trade_id": "364"
     },
     {
      "client_id": "crt_fx-XAU_USD-202612300535-1",
      "order_id": "363",
      "units": 1.7,
      "target": 3577.075,
-     "trade_id": null
+     "trade_id": "367"
     }
    ],
    "closed": false,
