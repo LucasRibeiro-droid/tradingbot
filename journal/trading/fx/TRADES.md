@@ -24,3 +24,4 @@
 | 2026-12-28 02:35 | XAU_USD | short | +2.06 | +21.84 | [page](trades/2026-12-28_0235_XAU_USD.md) |
 | 2026-12-29 14:25 | NAS100_USD | short | -1.10 | -5.40 | [page](trades/2026-12-29_1425_NAS100_USD.md) |
 | 2026-12-29 14:50 | NAS100_USD | short | -1.00 | -10.01 | [page](trades/2026-12-29_1450_NAS100_USD.md) |
+| 2026-12-30 05:10 | XAU_USD | long | +2.08 | +19.82 | [page](trades/2026-12-30_0510_XAU_USD.md) |
