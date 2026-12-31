@@ -138,3 +138,4 @@
 | 2026-12-30 19:00 | session start (paper): equity 96947.72, buying power 387790.88, shorting on |  |  |
 | 2026-12-30 20:55 | session end | 0 trades, 0 instruments | review to write |
 | 2026-12-31 19:29 | session start (paper): equity 96947.72, buying power 387790.88, shorting on |  |  |
+| 2026-12-31 20:55 | session end | 0 trades, 0 instruments | review to write |
