@@ -424,3 +424,4 @@
 | 2026-12-31 22:00 | market closed and nothing open: session end |  |  |
 | 2027-01-01 00:51 | session start (practice): NAV 99980.6711 GBP, 0 trade(s) open in the state |  |  |
 | 2027-01-01 06:36 | session hand-off (runner time limit) | orders and trades stay protected at OANDA | next run resumes |
+| 2027-01-01 06:37 | session start (practice): NAV 99980.6711 GBP, 0 trade(s) open in the state |  |  |
